@@ -1,6 +1,6 @@
 UI Dashboard should display:
 "Take an umbrella"
-Calendar Today: "Events [Hygenist 3pm, then Poker Night 4pm then]"
+Calendar Today: "Events [Dentist 3pm, then Poker Night 4pm then]"
 Calendar Tomorrow: 
 Alarm time:
 
